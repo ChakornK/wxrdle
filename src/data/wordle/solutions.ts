@@ -1,9 +1,5 @@
 // THIS FILE IS AUTO-GENERATED. DO NOT EDIT.
 export const SOLUTIONS = {
-  "2026-11-28": {
-    "id": 1988,
-    "word": "woozy"
-  },
   "2026-11-29": {
     "id": 1989,
     "word": "peony"
@@ -27,5 +23,9 @@ export const SOLUTIONS = {
   "2026-12-04": {
     "id": 1994,
     "word": "fight"
+  },
+  "2026-12-05": {
+    "id": 1995,
+    "word": "cress"
   }
 };
