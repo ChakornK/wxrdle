@@ -1,9 +1,5 @@
 // THIS FILE IS AUTO-GENERATED. DO NOT EDIT.
 export const SOLUTIONS = {
-  "2026-12-12": {
-    "id": 2002,
-    "word": "agave"
-  },
   "2026-12-13": {
     "id": 2003,
     "word": "remap"
@@ -27,5 +23,9 @@ export const SOLUTIONS = {
   "2026-12-18": {
     "id": 2008,
     "word": "tread"
+  },
+  "2026-12-19": {
+    "id": 2009,
+    "word": "stuck"
   }
 };
